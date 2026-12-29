@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>O saldo caiu. O mês deu lucro. · Aula interativa</title>
+<!-- Página para apresentar: amplia a aula até encher a janela no computador. No celular ela abre no tamanho normal. -->
+<style>html,body{margin:0;height:100%;background:#0f3a45;overflow:hidden}iframe{border:0;position:absolute;left:0;top:0;transform-origin:0 0;background:#fff}</style>
+</head><body><iframe id="aula" src="aula/index.html" title="Aula interativa: O saldo caiu. O mês deu lucro." allow="fullscreen"></iframe>
+<script>
+const q=document.getElementById('aula');
+function ajusta(){const w=innerWidth,h=innerHeight,k=w<900?1:Math.max(1,h/690);q.style.width=w/k+'px';q.style.height=h/k+'px';q.style.transform=k===1?'':'scale('+k+')'}
+addEventListener('resize',ajusta);ajusta();q.focus();
+</script></body></html>
